@@ -1,2 +1,2 @@
-# Entertainment_programs
-Entertainment Programs.
+# Countdown
+- A terminal countdown tool
