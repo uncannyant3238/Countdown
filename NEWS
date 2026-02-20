@@ -1,0 +1,28 @@
+============================================
+
+Version 1.0 News:
+    Countdown on the shell.
+
+    The numbers have colors. 
+
+    0: white
+    1: Red
+    2: Orange (Light red)
+    3: Yellow
+    4: Green
+    5: Cyan
+    6: Blue
+    7: Purple
+    8: Pink (Light purple)
+    9: Gray
+
+=============================================
+
+Version 1.1 News:
+
+    Add 3 parameter.:
+        --help -h: Display the usage.
+        --nocolor -p: Deprecated color numbers.
+        --version (-V): Display version info.
+
+=============================================
