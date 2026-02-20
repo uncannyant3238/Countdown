@@ -1,0 +1,13 @@
+# countdown
+Countdown on the shell. 
+
+## Function and characteristics
+    -- Run under pure command-line mode.
+    -- Countdown on the shell.
+    -- Can display the color numbers.
+
+## Installation Guide
+    Run "./configure" to check gcc... and generate "Makefile".
+    Then run "make" to make.
+    If you want to install and enter the system, Then run "make install" under the root or sudo.
+    # You must installed gcc, g++, automake, make! Otherwise will install failed, Then endure! 
